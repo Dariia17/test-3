@@ -1,2 +1,5 @@
 # ignore all side
 *.side
+
+# ignore all Pics
+Pics/*
